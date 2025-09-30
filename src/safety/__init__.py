@@ -1,0 +1,3 @@
+"""
+Safety package initialization.
+"""

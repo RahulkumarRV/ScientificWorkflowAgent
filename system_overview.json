@@ -1,0 +1,35 @@
+{
+  "project_name": "Scientific Workflow Agent System",
+  "description": "Agentic system for building scientific workflows using CoRE stack and external APIs",
+  "key_capabilities": [
+    "CoRE Stack API integration for micro-watershed data",
+    "Google Places API integration for location-based services",
+    "Spatial analysis tools for GIS operations",
+    "Knowledge graph-driven tool discovery",
+    "Automated workflow construction",
+    "STACD DAG generation and modification",
+    "Safety validation and compliance checking",
+    "Interactive visualization and mapping"
+  ],
+  "core_components": {
+    "agent": "Main orchestration and reasoning system",
+    "tools": "Registry and implementations of scientific analysis tools",
+    "workflows": "Builder and executor for scientific workflows",
+    "apis": "Integration with CoRE stack and external data sources",
+    "knowledge": "Graph-based tool discovery and recommendation system",
+    "safety": "Validation and compliance checking system"
+  },
+  "example_use_cases": [
+    "Fertilizer shop accessibility analysis for micro-watersheds",
+    "Forest restoration planning with native species recommendations",
+    "Agricultural risk assessment and monitoring",
+    "Environmental impact analysis and reporting"
+  ],
+  "architecture_highlights": [
+    "Inspired by SciToolAgent research paper",
+    "Modular design with pluggable tool system",
+    "Async/await for efficient API handling",
+    "Knowledge graph for intelligent tool selection",
+    "Safety-first design with validation at every step"
+  ]
+}

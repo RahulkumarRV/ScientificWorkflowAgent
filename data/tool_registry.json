@@ -1,0 +1,219 @@
+{
+  "core_stack_watershed_data": {
+    "metadata": {
+      "name": "core_stack_watershed_data",
+      "description": "Fetch micro-watershed data from CoRE Stack API",
+      "tool_type": "data_source",
+      "input_types": [
+        "geospatial"
+      ],
+      "output_types": [
+        "geospatial",
+        "tabular"
+      ],
+      "domains": [
+        "hydrology",
+        "agriculture",
+        "environmental"
+      ],
+      "capabilities": [
+        "watershed_analysis",
+        "spatial_data",
+        "land_use"
+      ],
+      "requirements": [
+        "core_stack_api_key"
+      ],
+      "parameters": {
+        "tehsil": {
+          "type": "string",
+          "required": true
+        },
+        "data_type": {
+          "type": "string",
+          "options": [
+            "rainfall",
+            "runoff",
+            "land_use"
+          ]
+        }
+      },
+      "examples": [
+        {
+          "tehsil": "Pune",
+          "data_type": "rainfall"
+        }
+      ],
+      "version": "1.0.0",
+      "author": "CoRE Stack Team",
+      "documentation_url": null,
+      "source_url": null
+    },
+    "module_path": "src.apis.core_stack",
+    "class_name": "CoreStackWatershedTool"
+  },
+  "google_places_search": {
+    "metadata": {
+      "name": "google_places_search",
+      "description": "Search for places using Google Places API",
+      "tool_type": "data_source",
+      "input_types": [
+        "geospatial",
+        "text"
+      ],
+      "output_types": [
+        "geospatial",
+        "tabular"
+      ],
+      "domains": [
+        "spatial",
+        "commerce",
+        "agriculture"
+      ],
+      "capabilities": [
+        "location_search",
+        "business_data",
+        "spatial_analysis"
+      ],
+      "requirements": [
+        "google_places_api_key"
+      ],
+      "parameters": {
+        "query": {
+          "type": "string",
+          "required": true
+        },
+        "location": {
+          "type": "geojson",
+          "required": true
+        },
+        "radius": {
+          "type": "number",
+          "default": 5000
+        }
+      },
+      "examples": [
+        {
+          "query": "fertilizer shop",
+          "location": {
+            "lat": 18.5204,
+            "lng": 73.8567
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "author": "Geo Agent Team",
+      "documentation_url": null,
+      "source_url": null
+    },
+    "module_path": "src.apis.external",
+    "class_name": "GooglePlacesTool"
+  },
+  "spatial_intersection": {
+    "metadata": {
+      "name": "spatial_intersection",
+      "description": "Perform spatial intersection analysis between geometries",
+      "tool_type": "analysis",
+      "input_types": [
+        "geospatial",
+        "vector"
+      ],
+      "output_types": [
+        "geospatial",
+        "tabular"
+      ],
+      "domains": [
+        "spatial",
+        "gis",
+        "environmental"
+      ],
+      "capabilities": [
+        "spatial_analysis",
+        "intersection",
+        "geometry_operations"
+      ],
+      "requirements": [
+        "geopandas",
+        "shapely"
+      ],
+      "parameters": {
+        "layer1": {
+          "type": "geodataframe",
+          "required": true
+        },
+        "layer2": {
+          "type": "geodataframe",
+          "required": true
+        },
+        "operation": {
+          "type": "string",
+          "default": "intersection"
+        }
+      },
+      "examples": [
+        {
+          "operation": "intersection"
+        }
+      ],
+      "version": "1.0.0",
+      "author": "Geo Agent Team",
+      "documentation_url": null,
+      "source_url": null
+    },
+    "module_path": "src.tools.spatial",
+    "class_name": "SpatialIntersectionTool"
+  },
+  "distance_analysis": {
+    "metadata": {
+      "name": "distance_analysis",
+      "description": "Calculate distances and accessibility metrics",
+      "tool_type": "analysis",
+      "input_types": [
+        "geospatial"
+      ],
+      "output_types": [
+        "tabular",
+        "geospatial"
+      ],
+      "domains": [
+        "spatial",
+        "accessibility",
+        "transportation"
+      ],
+      "capabilities": [
+        "distance_calculation",
+        "accessibility",
+        "ranking"
+      ],
+      "requirements": [
+        "geopandas",
+        "shapely"
+      ],
+      "parameters": {
+        "origins": {
+          "type": "geodataframe",
+          "required": true
+        },
+        "destinations": {
+          "type": "geodataframe",
+          "required": true
+        },
+        "method": {
+          "type": "string",
+          "default": "euclidean"
+        }
+      },
+      "examples": [
+        {
+          "method": "euclidean"
+        }
+      ],
+      "version": "1.0.0",
+      "author": "Geo Agent Team",
+      "documentation_url": null,
+      "source_url": null
+    },
+    "module_path": "src.tools.spatial",
+    "class_name": "DistanceAnalysisTool"
+  }
+}

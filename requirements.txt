@@ -1,0 +1,55 @@
+# Core dependencies
+openai>=1.0.0
+anthropic>=0.8.0
+langchain>=0.1.0
+langchain-community>=0.3.0
+langchain-openai>=0.0.5
+langchain-anthropic>=0.1.0
+
+# Geospatial and data processing
+geopandas>=0.14.0
+shapely>=2.0.0
+rasterio>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+pyproj>=3.5.0
+folium>=0.15.0
+
+# Web APIs and HTTP
+requests>=2.31.0
+httpx>=0.25.0
+aiohttp>=3.9.0
+
+# Workflow and orchestration
+networkx>=3.2.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Database and storage
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0  # PostgreSQL adapter
+asyncpg>=0.29.0  # Async PostgreSQL adapter
+alembic>=1.12.0  # Database migrations
+sqlalchemy-utils>=0.41.0  # Database utilities
+geoalchemy2>=0.14.0  # PostGIS integration
+
+# Visualization and plotting
+matplotlib>=3.8.0
+plotly>=5.17.0
+seaborn>=0.13.0
+
+# Jupyter and notebooks
+jupyter>=1.0.0
+ipykernel>=6.26.0
+
+# Utilities
+python-dotenv>=1.0.0
+click>=8.1.0
+rich>=13.7.0
+tqdm>=4.66.0
+PyYAML>=6.0.0
+scikit-learn>=1.3.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
