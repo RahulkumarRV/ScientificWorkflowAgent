@@ -436,7 +436,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 - **Issues**: Report bugs and request features via GitHub Issues
 - **Discussions**: Join community discussions in GitHub Discussions
-- **Email**: Contact the maintainers at [email@domain.com]
+- **Email**: Contact the maintainers at [rahulkumar665550@gmail.com]
 
 ---
 
